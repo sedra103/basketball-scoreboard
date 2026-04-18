@@ -1,0 +1,77 @@
+@font-face {
+    font-family: "Cursed Timer ULiL";
+    src: url('./CursedTimerUlil-Aznm.ttf') format('truetype');
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1B244A;
+    color: #F5F3FF;
+    width: 575px;
+    height: 385px;
+    padding: 20px 8px;
+    border-radius: 16px;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.score-board {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.leader {
+    padding: 5px 10px;
+  box-shadow: 0 0 15px gold;
+  transform: scale(1.05);
+  transition: 0.3s;
+
+}
+
+.title {
+    font-size: 40px;
+    font-weight: 700px;
+    line-height: 35px;
+}
+
+.score{
+    font-size: 90px;
+    font-weight: bold;
+    background-color: #080001;
+    width: 150px;
+    height: 120px;
+    text-align: center;
+    line-height: 120px;
+    border-radius: 5px;
+    color: #F94F6D;
+    font-family: "Cursed Timer ULiL";
+    font-weight: 400;
+}
+
+.btns {
+    display: flex;
+    gap: 5px;
+   
+}
+
+.add-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 5px;
+    border: 2px solid #9AABD8;
+    text-align: center;
+    background-color: transparent;
+    color: #9AABD8;
+    cursor: pointer;
+    font-family: "Cursed Timer ULiL";
+    font-size: 18px;
+    font-weight: 400;
+}
